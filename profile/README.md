@@ -1,23 +1,20 @@
-<p align="center">
-  <a href="https://soun.bonnyhka.dev"><img src="banner.jpg" alt="soun" width="100%"></a>
-</p>
-
-<h3 align="center">YouTube Music and SoundCloud, one library, every device.</h3>
-<p align="center">A music player that is free while in alpha.</p>
+<a href="https://soun.bonnyhka.dev"><img src="hero.webp" width="100%" alt="soun. Everything you play, in one place. A music player, free while in alpha."></a>
 
 <p align="center">
-  <a href="https://soun.bonnyhka.dev"><b>soun.bonnyhka.dev</b></a>&emsp;&emsp;
-  <a href="https://t.me/getsoun"><b>Telegram</b></a>&emsp;&emsp;
-  <a href="https://www.tiktok.com/@getsoun"><b>TikTok</b></a>
+  <a href="https://soun.bonnyhka.dev"><img src="btn-open.png" height="52" alt="Open soun"></a>&nbsp;
+  <a href="https://t.me/getsoun"><img src="btn-telegram.png" height="52" alt="Telegram"></a>&nbsp;
+  <a href="https://www.tiktok.com/@getsoun"><img src="btn-tiktok.png" height="52" alt="TikTok"></a>
 </p>
 
-<br>
+<img src="pulse.webp" width="100%" alt="Pulse follows your mood: a stream built from what you play. Every like and skip steers it.">
 
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><img src="trend.webp" width="96" alt=""><br><b>Pulse</b><br>A stream built from what you play. Every like and skip steers it.</td>
-    <td align="center" width="25%"><img src="likes-3.webp" width="96" alt=""><br><b>One library</b><br>Your liked songs and playlists, brought over from the services you use.</td>
-    <td align="center" width="25%"><img src="friends.webp" width="96" alt=""><br><b>Friends</b><br>Follow them by @name and their likes find their way into your mixes.</td>
-    <td align="center" width="25%"><img src="everywhere.webp" width="96" alt=""><br><b>Everywhere</b><br>Android, Windows, Linux and the web, with the same music on all of them.</td>
-  </tr>
-</table>
+<img src="library.webp" width="100%" alt="Bring your music with you: likes and playlists from SoundCloud, Spotify and YouTube Music, in one library on every device.">
+
+<img src="pins.webp" width="100%" alt="Collect pins, follow friends. Their likes find their way into your mixes.">
+
+<p align="center">
+  <a href="https://soun.bonnyhka.dev"><img src="app-android.png" width="24%" alt="Android, 8 and newer"></a>
+  <a href="https://soun.bonnyhka.dev"><img src="app-windows.png" width="24%" alt="Windows 10 and 11"></a>
+  <a href="https://soun.bonnyhka.dev"><img src="app-linux.png" width="24%" alt="Linux, 64-bit"></a>
+  <a href="https://soun.bonnyhka.dev"><img src="app-web.png" width="24%" alt="Web, any browser"></a>
+</p>
