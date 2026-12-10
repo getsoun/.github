@@ -13,8 +13,8 @@
 <img src="pins.webp" width="100%" alt="Collect pins, follow friends. Their likes find their way into your mixes.">
 
 <p align="center">
-  <a href="https://soun.bonnyhka.dev"><img src="app-android.png" width="24%" alt="Android, 8 and newer"></a>
-  <a href="https://soun.bonnyhka.dev"><img src="app-windows.png" width="24%" alt="Windows 10 and 11"></a>
-  <a href="https://soun.bonnyhka.dev"><img src="app-linux.png" width="24%" alt="Linux, 64-bit"></a>
-  <a href="https://soun.bonnyhka.dev"><img src="app-web.png" width="24%" alt="Web, any browser"></a>
+  <a href="https://soun.bonnyhka.dev/#made"><img src="app-android.png" width="24%" alt="Android, 8 and newer"></a>
+  <a href="https://soun.bonnyhka.dev/#made"><img src="app-windows.png" width="24%" alt="Windows 10 and 11"></a>
+  <a href="https://soun.bonnyhka.dev/#made"><img src="app-linux.png" width="24%" alt="Linux, 64-bit"></a>
+  <a href="https://soun.bonnyhka.dev/#made"><img src="app-web.png" width="24%" alt="Web, any browser"></a>
 </p>
